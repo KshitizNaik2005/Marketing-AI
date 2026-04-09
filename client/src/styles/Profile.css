@@ -1,0 +1,109 @@
+/* ============================================
+   Profile - Dark Purple SaaS Theme
+============================================ */
+
+.profile-page {
+  padding: 2rem;
+  background: var(--bg-base);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+.profile-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* Layout */
+.profile-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 900px) {
+  .profile-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Cards */
+.profile-card,
+.profile-info-card {
+  background: var(--gradient-card);
+  padding: 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card);
+  transition: all 0.3s ease;
+}
+
+.profile-card:hover,
+.profile-info-card:hover {
+  box-shadow: var(--shadow-elevated);
+}
+
+/* Form Fields */
+.profile-field {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-field label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.profile-field input {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.profile-field input:focus {
+  outline: none;
+  border-color: var(--purple);
+  box-shadow: 0 0 0 3px hsl(270, 80%, 65%, 0.2);
+}
+
+/* Save Button */
+.profile-save-btn {
+  width: 100%;
+  padding: 0.9rem;
+  border-radius: var(--radius);
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: var(--shadow-glow-sm);
+  transition: all 0.3s ease;
+}
+
+.profile-save-btn:hover {
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-2px);
+}
+
+/* Account Info */
+.profile-info-card h3 {
+  font-family: var(--font-heading);
+  margin-bottom: 1.5rem;
+}
+
+.profile-info-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+}

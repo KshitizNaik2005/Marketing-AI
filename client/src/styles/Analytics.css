@@ -1,0 +1,81 @@
+/* ============================================
+   Analytics - Dark Purple SaaS Theme
+============================================ */
+
+.analytics-page {
+  padding: 2rem;
+  background: var(--bg-base);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+.analytics-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* KPI Cards */
+.analytics-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.analytics-card {
+  background: var(--gradient-card);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.analytics-card:hover {
+  box-shadow: var(--shadow-elevated);
+}
+
+.analytics-card h3 {
+  margin: 0.75rem 0;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.analytics-card p {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* Charts Grid */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 900px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.analytics-chart-card {
+  background: var(--gradient-card);
+  padding: 2rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-card);
+  transition: all 0.3s ease;
+}
+
+.analytics-chart-card:hover {
+  box-shadow: var(--shadow-elevated);
+}
+
+.analytics-chart-card h3 {
+  font-family: var(--font-heading);
+  margin-bottom: 1.5rem;
+}
